@@ -3,6 +3,8 @@
 
 ## Tools
 
+[Lead Scorer](https://lead-scorer.com/mcp-server) Connect an AI agent to a B2B workspace for market monitoring, LinkedIn content, prospect scoring, and deal tracking.
+
 [VoiceForms](https://voiceforms.anvevoice.app) AI voice forms for sales teams. Capture leads with voice. 85% completion rate.
 
 ## Contributing

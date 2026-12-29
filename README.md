@@ -3,6 +3,8 @@
 
 ## Tools
 
+[Leadsets](https://www.leadsets.ai) Unlimited B2B Contact Data for AI Agents, Starting from $29/mo (paid plans; fair-use rate limits apply).
+
 [VoiceForms](https://voiceforms.anvevoice.app) AI voice forms for sales teams. Capture leads with voice. 85% completion rate.
 
 ## Contributing
